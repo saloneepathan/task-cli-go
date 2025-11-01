@@ -33,8 +33,8 @@ taskcli/
 
 2. Clone this repository:
    ```bash
-   git clone https://github.com/<your-username>/taskcli.git
-   cd taskcli
+   git clone https://github.com/saloneepathan/task-cli-go.git
+   cd task-cli-go
    ```
 
 3. Run the app directly:
